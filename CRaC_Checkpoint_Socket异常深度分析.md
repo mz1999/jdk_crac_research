@@ -16,26 +16,7 @@
 
 ### 1.1 异常信息
 
-```
-An exception during a checkpoint operation: jdk.internal.crac.mirror.CheckpointException
-
-Suppressed: jdk.internal.crac.mirror.impl.CheckpointOpenResourceException:
-FileDescriptor 449: socket: family=AF_INET type=SOCK_STREAM
-localaddr=020059d8c0a801d80000000000000000
-remoteaddr=0200848ec0a801d80000000000000000
-
-at java.base/java.io.FileDescriptor$FileDescriptorResource.lambda$beforeCheckpoint$0(FileDescriptor.java: 87)
-at java.base/jdk.internal.crac.mirror.Core.checkpointRestore1(Core.java: 170)
-at java.base/jdk.internal.crac.mirror.Core.checkpointRestore(Core.java: 315)
-at java.base/jdk.internal.crac.mirror.Core.checkpointRestoreInternal(Core.java: 328)
-
-Caused by: java.lang.Exception: This file descriptor was created by
-http-listener-1-kernel (1) SelectorRunner at epoch: 1766977061478 here at
-java.base/jdk.internal.crac.JDKFdResource.<init>(JDKFdResource.java: 65)
-at java.base/java.io.FileDescriptor.<init>(FileDescriptor.java: 126)
-at java.base/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java: 395)
-at org.glassfish.grizzly.nio.transport.TCPNIOServerConnection.doAccept(TCPNIOServerConnection.java: 184)
-```
+![CheckpointException](https://cdn.mazhen.tech/2026/20260107152702691.png)
 
 ### 1.2 用户配置
 
